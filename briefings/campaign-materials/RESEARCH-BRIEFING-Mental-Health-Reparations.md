@@ -22,7 +22,7 @@ This research briefing synthesizes evidence on mental health inequalities affect
 3. **How costs of mental health crisis are currently distributed** between individuals, communities, and institutions
 4. **What frameworks exist for understanding reparative justice** in mental health contexts and what evidence supports specific intervention approaches
 
-**Key Finding:** UK Black queer communities experience systematic exclusion from effective NHS mental health services (3.8% talking therapy completion rate vs 79.8% for white groups) while simultaneously providing community-led interventions that demonstrate measurable impact. Evidence suggests community-led approaches address root causes that clinical services leave unaddressed, raising questions about optimal resource allocation and service design.
+**Key Finding:** UK Black queer communities experience systematic exclusion from effective NHS mental health services (Black service users are less likely to self-refer, be assessed or start NHS talking therapies at every stage of the pathway: Harwood et al., 2021) while simultaneously providing community-led interventions that demonstrate measurable impact. Evidence suggests community-led approaches address root causes that clinical services leave unaddressed, raising questions about optimal resource allocation and service design.
 
 ---
 
@@ -147,8 +147,8 @@ Isolation is the strongest predictor of suicide risk across populations (Calati 
 - Finding: "Even before the COVID-19 lockdown, Black Queer men in London experienced loneliness much more often than Black Londoners generally"
 
 **Centre for Mental Health - NHS Service Disparities (2024):**
-- Black ethnic groups: 3.8% talking therapy completion rate
-- White groups: 79.8% completion rate (NHS Talking Therapies Annual Report 2022/23)
+- Black people: about 36 finished courses of treatment per 100 referrals; recovery rate 49.1%
+- White people: about 42 per 100 referrals; recovery rate 50.8% (NHS Talking Therapies Annual Report 2022/23)
 - Black adults experience far higher rates of detention under Mental Health Act
 - Young Black people face multiple barriers to mental health support despite elevated risks
 
@@ -286,7 +286,7 @@ Mental health services can cause iatrogenic harm through:
 
 - Black queer men experience loneliness at more than double the rate of Black Londoners generally (Berkeley et al., 2020)
 - Black-led community organisations offer respite from racism and facilitate access to support systems (Ejegi-Memeh, Berkeley et al., 2025)
-- NHS talking therapy completion rates show stark disparities: 3.8% for Black ethnic groups vs 79.8% for white groups (Centre for Mental Health, 2024)
+- NHS talking therapy outcomes show disparities: in 2022/23 Black people finished about 36 courses of treatment per 100 referrals, against 42 for white people (NHS Talking Therapies Annual Report 2022/23)
 
 **Finding 6:** Mutual aid addresses root economic causes of mental distress
 
@@ -358,7 +358,7 @@ Literature on comparative costs reveals:
 
 **Culturally competent therapy access:**
 - Average therapy cost: £50-150 per session in private market
-- NHS talking therapy completion rates: 3.8% for Black ethnic groups vs 79.8% for white groups
+- NHS talking therapies, 2022/23: Black people finished about 36 courses of treatment per 100 referrals, against 42 for white people
 - Subsidy models could expand access to affirming practitioners
 
 **Research and documentation:**

@@ -903,6 +903,21 @@ Email: research@blkoutuk.com
                         <a href="https://blkoutuk.com/donate" target="_blank" rel="noopener noreferrer" className="hover:text-act-pink focus:text-act-pink focus:outline-none underline decoration-2 underline-offset-4 flex items-center gap-1"><Gift size={14} /> DONATE</a>
                         <a href="https://docs.google.com/document/d/1W-AEJX0XA0oCtIlu-POCpl3BXCio22KnARNd2TG98eM/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className="hover:text-act-pink focus:text-act-pink focus:outline-none underline decoration-2 underline-offset-4">PROJECT OUTLINE</a>
                     </div>
+                    <nav aria-label="Critical Frequency briefings" className="mt-4 flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm uppercase">
+                        <span className="font-bold">BRIEFINGS:</span>
+                        {[
+                            ['/research-briefing.html', 'Research briefing'],
+                            ['/research-briefing-prose.html', 'The evidence (essay)'],
+                            ['/outcomes-paper.html', 'Outcomes paper'],
+                            ['/policy-briefing.html', 'Policy briefing'],
+                            ['/cost-model.html', 'Cost model'],
+                            ['/user-journeys.html', 'User journeys'],
+                            ['/who-are-uk-black-queer-men.html', "Who are the UK's Black queer men?"],
+                            ['/podcast-pilot.html', 'Podcast pilot'],
+                        ].map(([href, label]) => (
+                            <a key={href} href={href} className="hover:text-act-pink focus:text-act-pink focus:outline-none underline decoration-2 underline-offset-4">{label}</a>
+                        ))}
+                    </nav>
         </div>
       </section>
     </div>
